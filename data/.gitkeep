@@ -1,0 +1,5 @@
+# This file ensures the data directory is tracked by git
+# Actual JSON data files should be ignored (see .gitignore)
+
+
+
